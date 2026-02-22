@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+
+@layer utilities{
+    .border-1 {
+        border-width: 1px;
+    }
+    .rounded-1{
+        border-radius: 8px;
+    }
+    .none-rounded-right{
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+}
+
+@layer base {
+  a {
+    @apply hover:bg-blue-200 hover:rounded;
+  }
+}
